@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+.streamlit/admin-password.txt
+.env
+.env.*
+!.env.example
+.neon
+node_modules/
+*.db
+*.db-*
+.DS_Store

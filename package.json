@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@neon/config": "^1.14.8",
+    "@neon/env": "^2.1.11"
+  },
+  "name": "secret-santa-2026",
+  "private": true,
+  "scripts": {
+    "build": "npm run check:neon && node scripts/python.mjs build",
+    "start": "node scripts/python.mjs start",
+    "test": "node scripts/python.mjs test",
+    "setup": "node scripts/python.mjs setup",
+    "test:neon": "node scripts/python.mjs test:neon",
+    "check:neon": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
